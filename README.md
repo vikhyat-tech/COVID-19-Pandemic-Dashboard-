@@ -17,7 +17,7 @@ In this short demo, I've showcased:
 
  🎛️ Dynamic Filters — State, Year, Month & MMWR Week for detailed, granular analysis
 
-[Dashboard](Screenshot%2026-12-15%214245.png)
+![Dashboard](Screenshot%2026-12-15%214245.png)
 
 🛠️ Tools & Skills Applied: Power BI | Data Visualization | DAX | Data Modeling | Geo-Spatial Analysis | KPI Dashboard Design | Interactive Reporting | Data Cleaning | Business Intelligence
 
