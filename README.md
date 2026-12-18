@@ -17,6 +17,8 @@ In this short demo, I've showcased:
 
  🎛️ Dynamic Filters — State, Year, Month & MMWR Week for detailed, granular analysis
 
+ Screenshot 2026-12-15 214245.png
+
 🛠️ Tools & Skills Applied: Power BI | Data Visualization | DAX | Data Modeling | Geo-Spatial Analysis | KPI Dashboard Design | Interactive Reporting | Data Cleaning | Business Intelligence
 
 This project helped me strengthen my ability to work with large-scale public health datasets, build clear, intuitive dashboards, and present complex data in a simple, easy-to-understand format — a skill I'm continuously developing as I work toward becoming an AI Engineer. 
